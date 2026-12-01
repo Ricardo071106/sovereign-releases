@@ -1,14 +1,23 @@
 {
- "ultima": "1.1.10",
- "minima": "1.1.10",
+ "ultima": "1.1.11",
+ "minima": "1.1.11",
+ "versao_mac": "1.1.11",
+ "versao_windows": "1.1.11",
  "notas": [
-  "Sem simulação: sem corretora conectada a carteira fica zerada e nenhuma ordem é executada",
-  "Terminal mais fluido ao arrastar e redimensionar janelas",
-  "Gráficos sem animação nas atualizações",
-  "Programa mais leve: SEC desligada sem identificação e certificados corrigidos"
+  "MetaTrader 5 automático no Windows, no Mac e no Linux: só digitar login, senha e servidor",
+  "IBKR automática: o Sovereign instala e abre o IB Gateway e entra com o seu usuário e senha",
+  "Manual do MetaTrader 5 no Mac e no Linux, com figuras",
+  "Voos: conta grátis da OpenSky na aba Conexões",
+  "Ao abrir, oferece apagar as versões antigas do Sovereign",
+  "Gráfico: Renko, Range, Kagi, Ponto e Figura, VWAP ancorado, replay de mercado, ordens arrastáveis e 4 tempos lado a lado",
+  "B3: SuperDOM, footprint e Times & Trades com medidor de agressão",
+  "Ordens: breakeven, zeragem por horário, cesta e limite diário",
+  "Editor de estratégias sem programar, com teste no histórico e alarme",
+  "Desempenho e diário de trades, composição dos índices e calendário de vencimentos"
  ],
  "mac": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-mac.zip",
  "windows": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-windows.zip",
- "versao_mac": "1.1.11",
- "versao_windows": "1.1.10"
+ "servidor_linux": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-servidor-linux.zip",
+ "servidor_mac": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-servidor-mac.zip",
+ "servidor_windows": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-servidor-windows.zip"
 }
