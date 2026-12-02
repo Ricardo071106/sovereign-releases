@@ -1,13 +1,13 @@
 {
- "ultima": "1.1.12",
- "minima": "1.1.12",
- "versao_mac": "1.1.12",
- "versao_windows": "1.1.12",
+ "ultima": "1.1.13",
+ "minima": "1.1.13",
+ "versao_mac": "1.1.13",
+ "versao_windows": "1.1.13",
  "notas": [
-  "Saiu a conexão com a Área do Investidor da B3: o CPF, a senha e a carteira da B3 guardados são apagados ao abrir",
-  "Página de download com os três servidores (Windows, Mac e Linux) e as diferenças entre as versões",
-  "MetaTrader 5 e IBKR automáticos: só digitar login, senha e servidor",
-  "Gráfico: Renko, Range, Kagi, Ponto e Figura, VWAP ancorado, replay de mercado e ordens arrastáveis"
+  "A carteira da B3 (Área do Investidor) volta no programa de Mac e de Windows, normal e servidor: lê sozinho uma vez por dia",
+  "O Servidor Linux não lê a B3: a B3 barra a entrada por servidor sem tela",
+  "Página de download com as diferenças entre as versões",
+  "MetaTrader 5 e IBKR automáticos: só digitar login, senha e servidor"
  ],
  "mac": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-mac.zip",
  "windows": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-windows.zip",
