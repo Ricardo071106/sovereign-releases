@@ -1,10 +1,10 @@
 {
- "ultima": "1.1.16",
- "minima": "1.1.16",
- "versao_mac": "1.1.16",
- "versao_windows": "1.1.16",
+ "ultima": "1.1.17",
+ "minima": "1.1.17",
+ "versao_mac": "1.1.17",
+ "versao_windows": "1.1.17",
  "notas": [
-  "Brasão novo no Advisor, no Terminal, no ícone do programa e no site",
+  "Brasão revisado no Advisor, no Terminal, no ícone do programa e no site",
   "Notícias: 13 fontes novas do Brasil e comunicados das empresas à B3 na hora em que saem",
   "Pesquisa da empresa: aba Imprensa com comunicados, notícias das fontes do robô e Google Notícias",
   "Conexões: botão Desconectar em todas as conexões"
