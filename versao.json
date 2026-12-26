@@ -1,11 +1,11 @@
 {
- "ultima": "1.1.19",
- "minima": "1.1.19",
- "versao_mac": "1.1.19",
- "versao_windows": "1.1.19",
+ "ultima": "1.1.20",
+ "minima": "1.1.20",
+ "versao_mac": "1.1.20",
+ "versao_windows": "1.1.20",
  "notas": [
-  "Brasão novo da Abrahão Investimentos no ícone do programa, no Advisor, no Terminal e no site",
-  "Site: seção com o brasão do fundador"
+  "Novo nome no site: Sovereign",
+  "Brasão novo do Sovereign no ícone do programa, no Advisor, no Terminal e no site"
  ],
  "mac": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-mac.zip",
  "windows": "https://github.com/Ricardo071106/sovereign-releases/releases/latest/download/Sovereign-windows.zip",
